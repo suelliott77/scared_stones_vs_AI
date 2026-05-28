@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+.env*
+venv/
+*.venv
+env/
+
+# VS Code
+.vscode/
+
+# Logs and runtime data
+*.log
+FE-Agent/logs/
+
+# Emulator / ROM artifacts
+*.sav
+*.srm
+*.zip
+*.7z
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# macOS
+*.swp
+*~

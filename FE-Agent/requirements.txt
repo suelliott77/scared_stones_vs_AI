@@ -1,0 +1,5 @@
+anthropic
+pymem
+pywin32
+pillow
+pygetwindow
